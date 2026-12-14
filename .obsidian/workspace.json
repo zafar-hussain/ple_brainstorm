@@ -1,0 +1,215 @@
+{
+  "main": {
+    "id": "97f44193d4f4bb87",
+    "type": "split",
+    "children": [
+      {
+        "id": "ffcc9c8c1456384e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d254d12381dc73d6",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b29008972487d34c",
+    "type": "split",
+    "children": [
+      {
+        "id": "e23073568ad4e428",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e5e861859b4ec704",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "604b54378193eb36",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e19a44d49ff8437b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1e060201938c5cad",
+    "type": "split",
+    "children": [
+      {
+        "id": "5d8791ef13ebfa81",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f251be09cc9b1593",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "c9226fa86fc3867c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "70812a1786574d67",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b4d47a57214de100",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "821908473254d826",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "d254d12381dc73d6",
+  "lastOpenFiles": [
+    "wiki/index.md",
+    "PROJECT_SUMMARY.md",
+    "file:/home/h/Downloads/ple-agent-harness-architecture.md",
+    "file:/home/h/Downloads/SKILL.md",
+    "file:/home/h/Downloads/ple/AGENTS.md",
+    "AGENTS.md",
+    "ple_info.md",
+    "wiki/context-engineering-vs-deterministic-verification.md",
+    "wiki/baseline-agent-architectures.md",
+    "wiki/google-agent-harness-hackathon.md",
+    "wiki/engineering-disciplines.md",
+    "wiki/evaluating-dspy-programs-and-pipelines.md",
+    "wiki/context-selection-and-assembly.md",
+    "wiki/competition-deliverables-and-submission-process.md",
+    "wiki/source-ple-agent-harness-architecture.md",
+    "raw/ple-agent-harness-architecture.md",
+    "wiki/source-hackathon-overview.md",
+    "wiki/visual-problem-solving-in-agent-harnesses.md",
+    "wiki/kaggle-competition-overview.md",
+    "wiki/graphrag-and-knowledge-graph-construction.md",
+    "wiki/graphic-organizers-in-context-engineering.md",
+    "wiki/evaluation-and-grading.md",
+    "wiki/context-writing-and-scratchpad.md",
+    "wiki/context-compression-and-pruning.md",
+    "wiki/deterministic-verification-fea-toolchain.md",
+    "wiki/open-source-simulation-tools.md",
+    "raw/Introducing Physical-Engineering’s Last Exam for agents _ Google Cloud Blog.pdf",
+    "insert_maps.py"
+  ]
+}

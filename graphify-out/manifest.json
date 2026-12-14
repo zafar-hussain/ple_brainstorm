@@ -1,0 +1,686 @@
+{
+  "raw/ple-main/eval/dev_set.yaml": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814035,
+    "ast_hash": "892a056918df970fecf9dd7015ca329a",
+    "semantic_hash": "892a056918df970fecf9dd7015ca329a"
+  },
+  "raw/ple-main/eval/run.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814095,
+    "ast_hash": "a8ca05c7e696395a5cf601ec34fdf819",
+    "semantic_hash": "a8ca05c7e696395a5cf601ec34fdf819"
+  },
+  "raw/ple-main/kit/__init__.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814124,
+    "ast_hash": "328e0bb7cf647549c1cdc2c548df3720",
+    "semantic_hash": "328e0bb7cf647549c1cdc2c548df3720"
+  },
+  "raw/ple-main/kit/__main__.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814138,
+    "ast_hash": "0b9cd2f14e85dfdd8c42b4fcb8ceeec5",
+    "semantic_hash": "0b9cd2f14e85dfdd8c42b4fcb8ceeec5"
+  },
+  "raw/ple-main/kit/artifacts.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814155,
+    "ast_hash": "09492bea49f65559aad58bb1e0ec574f",
+    "semantic_hash": "09492bea49f65559aad58bb1e0ec574f"
+  },
+  "raw/ple-main/kit/build.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814167,
+    "ast_hash": "e6b48b468587329dd10c004b83dfe1d4",
+    "semantic_hash": "e6b48b468587329dd10c004b83dfe1d4"
+  },
+  "raw/ple-main/kit/capture.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281418,
+    "ast_hash": "014911b270a9f53892b5cbd1901fbae4",
+    "semantic_hash": "014911b270a9f53892b5cbd1901fbae4"
+  },
+  "raw/ple-main/kit/check.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281419,
+    "ast_hash": "33ee1ffc212b22c0af51da4a81439467",
+    "semantic_hash": "33ee1ffc212b22c0af51da4a81439467"
+  },
+  "raw/ple-main/kit/compose/docker-compose-egress-gost.yaml": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814202,
+    "ast_hash": "bc99180a31737ed93e8ea5f7c55495f1",
+    "semantic_hash": "bc99180a31737ed93e8ea5f7c55495f1"
+  },
+  "raw/ple-main/kit/compose/egress-gost.yaml": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814217,
+    "ast_hash": "7b5880b772b3041c0aa62942c376eb26",
+    "semantic_hash": "7b5880b772b3041c0aa62942c376eb26"
+  },
+  "raw/ple-main/kit/egress.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814226,
+    "ast_hash": "bd0de8280ab7279c9f772493681a3b0f",
+    "semantic_hash": "bd0de8280ab7279c9f772493681a3b0f"
+  },
+  "raw/ple-main/kit/export.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814238,
+    "ast_hash": "d4205a4b81f637a01bb4027a139955da",
+    "semantic_hash": "d4205a4b81f637a01bb4027a139955da"
+  },
+  "raw/ple-main/kit/harbor_agent.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814252,
+    "ast_hash": "78c8d98747ed0289a4bf18a7cef48371",
+    "semantic_hash": "78c8d98747ed0289a4bf18a7cef48371"
+  },
+  "raw/ple-main/kit/harbor_docker.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814264,
+    "ast_hash": "8dc8d43a172c544e37a46ae1899e9824",
+    "semantic_hash": "8dc8d43a172c544e37a46ae1899e9824"
+  },
+  "raw/ple-main/kit/model_proxy/config.yaml": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814274,
+    "ast_hash": "acaa6d17af582e2269941f503914c9ff",
+    "semantic_hash": "acaa6d17af582e2269941f503914c9ff"
+  },
+  "raw/ple-main/kit/model_proxy/effort_default.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814288,
+    "ast_hash": "d4e9e8cd824a0993c4ad2011e27fab96",
+    "semantic_hash": "d4e9e8cd824a0993c4ad2011e27fab96"
+  },
+  "raw/ple-main/kit/model_proxy/judge_fallback.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814298,
+    "ast_hash": "8ccdafd279c254ee549380fcfb974201",
+    "semantic_hash": "8ccdafd279c254ee549380fcfb974201"
+  },
+  "raw/ple-main/kit/model_proxy/start.sh": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281431,
+    "ast_hash": "3802f6ff3493f1e2bc94270c80944c01",
+    "semantic_hash": "3802f6ff3493f1e2bc94270c80944c01"
+  },
+  "raw/ple-main/kit/models.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814322,
+    "ast_hash": "694a228157af599a74dcb7f8d5a675dd",
+    "semantic_hash": "694a228157af599a74dcb7f8d5a675dd"
+  },
+  "raw/ple-main/kit/protocol.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814333,
+    "ast_hash": "a8f90851c307421203f4bb7ce60aee9a",
+    "semantic_hash": "a8f90851c307421203f4bb7ce60aee9a"
+  },
+  "raw/ple-main/kit/relay.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814343,
+    "ast_hash": "89bb8c73053de7e8dcb7ee8915452280",
+    "semantic_hash": "89bb8c73053de7e8dcb7ee8915452280"
+  },
+  "raw/ple-main/kit/replay_agent.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814355,
+    "ast_hash": "7875f09bffb7aa57f7b5374afe366228",
+    "semantic_hash": "7875f09bffb7aa57f7b5374afe366228"
+  },
+  "raw/ple-main/kit/spec.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814364,
+    "ast_hash": "563b47011f3ac2d0bd348f83fccea814",
+    "semantic_hash": "563b47011f3ac2d0bd348f83fccea814"
+  },
+  "raw/ple-main/kit/stack.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814376,
+    "ast_hash": "c102b4a63df2e55f22762c374fd6c862",
+    "semantic_hash": "c102b4a63df2e55f22762c374fd6c862"
+  },
+  "raw/ple-main/pyproject.toml": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281439,
+    "ast_hash": "d9106dfad829656907cbad5e078d698d",
+    "semantic_hash": "d9106dfad829656907cbad5e078d698d"
+  },
+  "raw/ple-main/sample_submissions/agy-gemini/install.sh": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.28144,
+    "ast_hash": "b3e1c02d56dbc4d6f86bc7e05428180a",
+    "semantic_hash": "b3e1c02d56dbc4d6f86bc7e05428180a"
+  },
+  "raw/ple-main/sample_submissions/agy-gemini/serve.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814412,
+    "ast_hash": "9a969f74a2f61657099d0ac6e1432b68",
+    "semantic_hash": "9a969f74a2f61657099d0ac6e1432b68"
+  },
+  "raw/ple-main/sample_submissions/agy-gemini/submission.yaml": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814426,
+    "ast_hash": "f4009e0c6ac5a52af6a74a03e85b0b12",
+    "semantic_hash": "f4009e0c6ac5a52af6a74a03e85b0b12"
+  },
+  "raw/ple-main/sample_submissions/agy-gemini/task_mcp.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814436,
+    "ast_hash": "ea621ca89560bac65e54d7ff2b2df6eb",
+    "semantic_hash": "ea621ca89560bac65e54d7ff2b2df6eb"
+  },
+  "raw/ple-main/sample_submissions/agy-gemini/taskbridge.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814448,
+    "ast_hash": "254c7cb533b60eacdc214c183c89bf28",
+    "semantic_hash": "254c7cb533b60eacdc214c183c89bf28"
+  },
+  "raw/ple-main/sample_submissions/custom-openai/serve.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281446,
+    "ast_hash": "18704ba59182ffaa3443dc8aa0a33fd7",
+    "semantic_hash": "18704ba59182ffaa3443dc8aa0a33fd7"
+  },
+  "raw/ple-main/sample_submissions/custom-openai/submission.yaml": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281447,
+    "ast_hash": "87a3d9f75765a81a0f557fa141aa5fea",
+    "semantic_hash": "87a3d9f75765a81a0f557fa141aa5fea"
+  },
+  "raw/ple-main/sample_submissions/custom-openai/taskbridge.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281448,
+    "ast_hash": "254c7cb533b60eacdc214c183c89bf28",
+    "semantic_hash": "254c7cb533b60eacdc214c183c89bf28"
+  },
+  "raw/ple-main/sample_submissions/hermes-opus/serve.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814493,
+    "ast_hash": "658579eb28894d59576127302580ee65",
+    "semantic_hash": "658579eb28894d59576127302580ee65"
+  },
+  "raw/ple-main/sample_submissions/hermes-opus/submission.yaml": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814505,
+    "ast_hash": "648995fa284f14fbf0b9be60bff42032",
+    "semantic_hash": "648995fa284f14fbf0b9be60bff42032"
+  },
+  "raw/ple-main/sample_submissions/hermes-opus/task_env/__init__.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814515,
+    "ast_hash": "7df6584eb5c0e293699bb525c79f063a",
+    "semantic_hash": "7df6584eb5c0e293699bb525c79f063a"
+  },
+  "raw/ple-main/sample_submissions/hermes-opus/task_env/plugin.yaml": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281453,
+    "ast_hash": "04f62da15659ee19289140ed71946f87",
+    "semantic_hash": "04f62da15659ee19289140ed71946f87"
+  },
+  "raw/ple-main/sample_submissions/hermes-opus/taskbridge.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814538,
+    "ast_hash": "254c7cb533b60eacdc214c183c89bf28",
+    "semantic_hash": "254c7cb533b60eacdc214c183c89bf28"
+  },
+  "raw/ple-main/sample_submissions/hermes-opus/thinking_patch.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814548,
+    "ast_hash": "c5af0980e0aee3cad97d7ef60c29b28b",
+    "semantic_hash": "c5af0980e0aee3cad97d7ef60c29b28b"
+  },
+  "raw/ple-main/sample_submissions/local-model/host/cloudflared.yml": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814565,
+    "ast_hash": "23ed344701809dc66113f457f415fd2b",
+    "semantic_hash": "23ed344701809dc66113f457f415fd2b"
+  },
+  "raw/ple-main/sample_submissions/local-model/serve.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814574,
+    "ast_hash": "18704ba59182ffaa3443dc8aa0a33fd7",
+    "semantic_hash": "18704ba59182ffaa3443dc8aa0a33fd7"
+  },
+  "raw/ple-main/sample_submissions/local-model/submission.yaml": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814586,
+    "ast_hash": "366fbd33907ed1378e6c5ea448dbe400",
+    "semantic_hash": "366fbd33907ed1378e6c5ea448dbe400"
+  },
+  "raw/ple-main/sample_submissions/local-model/taskbridge.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814598,
+    "ast_hash": "254c7cb533b60eacdc214c183c89bf28",
+    "semantic_hash": "254c7cb533b60eacdc214c183c89bf28"
+  },
+  "raw/ple-main/sample_submissions/minimal/serve.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814608,
+    "ast_hash": "6fa620430e559c6cfe67c04c808b73fa",
+    "semantic_hash": "6fa620430e559c6cfe67c04c808b73fa"
+  },
+  "raw/ple-main/sample_submissions/minimal/submission.yaml": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814617,
+    "ast_hash": "8c2f8347b729aaead1f45eb4f3d46341",
+    "semantic_hash": "8c2f8347b729aaead1f45eb4f3d46341"
+  },
+  "raw/ple-main/sample_submissions/minimal/taskbridge.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814627,
+    "ast_hash": "254c7cb533b60eacdc214c183c89bf28",
+    "semantic_hash": "254c7cb533b60eacdc214c183c89bf28"
+  },
+  "raw/ple-main/sample_submissions/node-protocol/package.json": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281464,
+    "ast_hash": "6e6699108ba50f6ef66ba3dadc0b4cdb",
+    "semantic_hash": "6e6699108ba50f6ef66ba3dadc0b4cdb"
+  },
+  "raw/ple-main/sample_submissions/node-protocol/serve.mjs": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281465,
+    "ast_hash": "9706ae5cb8d71f8a9bb3b1dd87bbb166",
+    "semantic_hash": "9706ae5cb8d71f8a9bb3b1dd87bbb166"
+  },
+  "raw/ple-main/sample_submissions/node-protocol/submission.yaml": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281466,
+    "ast_hash": "b2e3c4a52e333bcf19df85f3c61b730f",
+    "semantic_hash": "b2e3c4a52e333bcf19df85f3c61b730f"
+  },
+  "raw/ple-main/sample_submissions/pi-opus/harness.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814672,
+    "ast_hash": "c27204c954c912b13e09523c1f5b8e35",
+    "semantic_hash": "c27204c954c912b13e09523c1f5b8e35"
+  },
+  "raw/ple-main/sample_submissions/pi-opus/package.json": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814682,
+    "ast_hash": "84ee6c6c906860c78fc0ddbfe037f493",
+    "semantic_hash": "84ee6c6c906860c78fc0ddbfe037f493"
+  },
+  "raw/ple-main/sample_submissions/pi-opus/serve.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281469,
+    "ast_hash": "3e5b5a094773662fb935819aa1762e7f",
+    "semantic_hash": "3e5b5a094773662fb935819aa1762e7f"
+  },
+  "raw/ple-main/sample_submissions/pi-opus/submission.yaml": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814705,
+    "ast_hash": "f628892d3d357b927f5ee42bd9e58c95",
+    "semantic_hash": "f628892d3d357b927f5ee42bd9e58c95"
+  },
+  "raw/ple-main/sample_submissions/pi-opus/task-tools.ts": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814715,
+    "ast_hash": "b641afb55e5035641c9adced64586d3d",
+    "semantic_hash": "b641afb55e5035641c9adced64586d3d"
+  },
+  "raw/ple-main/sample_submissions/pi-opus/taskbridge.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814724,
+    "ast_hash": "254c7cb533b60eacdc214c183c89bf28",
+    "semantic_hash": "254c7cb533b60eacdc214c183c89bf28"
+  },
+  "raw/ple-main/sample_submissions/plan-verify/serve.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814739,
+    "ast_hash": "bd691d7ed22e9ec797535d86895e22ce",
+    "semantic_hash": "bd691d7ed22e9ec797535d86895e22ce"
+  },
+  "raw/ple-main/sample_submissions/plan-verify/submission.yaml": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281475,
+    "ast_hash": "3a405d5bdfda09bdec4b6cfc44f570da",
+    "semantic_hash": "3a405d5bdfda09bdec4b6cfc44f570da"
+  },
+  "raw/ple-main/sample_submissions/plan-verify/taskbridge.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281476,
+    "ast_hash": "254c7cb533b60eacdc214c183c89bf28",
+    "semantic_hash": "254c7cb533b60eacdc214c183c89bf28"
+  },
+  "raw/ple-main/sample_submissions/taskbridge.py": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814772,
+    "ast_hash": "254c7cb533b60eacdc214c183c89bf28",
+    "semantic_hash": "254c7cb533b60eacdc214c183c89bf28"
+  },
+  ".agents/rules/cloud-run-source-isolation.md": {
+    "mtime": 1796802365.3793972,
+    "seen": 1796821302.8408887,
+    "ast_hash": "7168c7907ae5c2cbc370d6f97e06389a",
+    "semantic_hash": ""
+  },
+  ".agents/rules/gcp-project-switching.md": {
+    "mtime": 1796802351.011407,
+    "seen": 1796821302.84089,
+    "ast_hash": "16e46229d942906331749d1365f9ce0f",
+    "semantic_hash": ""
+  },
+  ".agents/skills/graphify-headless/SKILL.md": {
+    "mtime": 1796802389.9593801,
+    "seen": 1796821302.8408906,
+    "ast_hash": "65ef75843ead222d4743371bd6ba55af",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1796821132.2744224,
+    "seen": 1796821302.8408916,
+    "ast_hash": "985c2e1d3d6b1b9d10b6521b4361a295",
+    "semantic_hash": ""
+  },
+  "PROJECT_SUMMARY.md": {
+    "mtime": 1796801919.2157044,
+    "seen": 1796821302.8408926,
+    "ast_hash": "fd1e370e15d5ca11b5629537381de10d",
+    "semantic_hash": ""
+  },
+  "ple_info.md": {
+    "mtime": 1796798844.6460226,
+    "seen": 1796821302.8408937,
+    "ast_hash": "fc2998677e83d2b33239c7fdeb20f12f",
+    "semantic_hash": ""
+  },
+  "raw/ple-main/CODE_OF_CONDUCT.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814784,
+    "ast_hash": "a70c7fa5cd2272465677346695a09ba7",
+    "semantic_hash": "a70c7fa5cd2272465677346695a09ba7"
+  },
+  "raw/ple-main/CONTRIBUTING.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814794,
+    "ast_hash": "094d6df830bc99775671185c396f5dd1",
+    "semantic_hash": "094d6df830bc99775671185c396f5dd1"
+  },
+  "raw/ple-main/README.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814808,
+    "ast_hash": "c045c43992bff53ba59bd2fd5f6693f9",
+    "semantic_hash": "c045c43992bff53ba59bd2fd5f6693f9"
+  },
+  "raw/ple-main/docs/artifacts.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281482,
+    "ast_hash": "be647ae20a0689c540bb1d00b0b90060",
+    "semantic_hash": "be647ae20a0689c540bb1d00b0b90060"
+  },
+  "raw/ple-main/docs/local-models.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281483,
+    "ast_hash": "6a622e5748b550c4db1d895def21cb8a",
+    "semantic_hash": "6a622e5748b550c4db1d895def21cb8a"
+  },
+  "raw/ple-main/docs/models.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814844,
+    "ast_hash": "6b265cd72b2959424de0a40aed2d433c",
+    "semantic_hash": "6b265cd72b2959424de0a40aed2d433c"
+  },
+  "raw/ple-main/docs/protocol.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814853,
+    "ast_hash": "23ada118cade8adf532aba1c91b30548",
+    "semantic_hash": "23ada118cade8adf532aba1c91b30548"
+  },
+  "raw/ple-main/docs/rules.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814865,
+    "ast_hash": "d4f64f01e16a79612f89046493ed0292",
+    "semantic_hash": "d4f64f01e16a79612f89046493ed0292"
+  },
+  "raw/ple-main/eval/README.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281488,
+    "ast_hash": "b4e538fd6aa55186cf41b61a9b11d330",
+    "semantic_hash": "b4e538fd6aa55186cf41b61a9b11d330"
+  },
+  "raw/ple-main/kit/README.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814891,
+    "ast_hash": "ecc57a42ecc3d9728287383327f6141c",
+    "semantic_hash": "ecc57a42ecc3d9728287383327f6141c"
+  },
+  "raw/ple-main/sample_submissions/README.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796821302.8409061,
+    "ast_hash": "6bb5501b44ce96440608778152941c5d",
+    "semantic_hash": ""
+  },
+  "raw/ple-main/sample_submissions/agy-gemini/README.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.28149,
+    "ast_hash": "598b560c191c81b6ab61a6540a600b5c",
+    "semantic_hash": "598b560c191c81b6ab61a6540a600b5c"
+  },
+  "raw/ple-main/sample_submissions/agy-gemini/requirements.txt": {
+    "mtime": 1795477947.0,
+    "seen": 1796821302.840908,
+    "ast_hash": "727f3e62262e1d38d2f291bd9a4d54ec",
+    "semantic_hash": ""
+  },
+  "raw/ple-main/sample_submissions/custom-openai/README.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814915,
+    "ast_hash": "5a17b6c84f86ef4d7d5537c9aa7eeab4",
+    "semantic_hash": "5a17b6c84f86ef4d7d5537c9aa7eeab4"
+  },
+  "raw/ple-main/sample_submissions/custom-openai/requirements.txt": {
+    "mtime": 1795477947.0,
+    "seen": 1796821302.8409102,
+    "ast_hash": "e754441acde2b1046389055d17c47200",
+    "semantic_hash": ""
+  },
+  "raw/ple-main/sample_submissions/hermes-opus/README.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814925,
+    "ast_hash": "a83198c8f1df1fde9a4ad3a5640913d3",
+    "semantic_hash": "a83198c8f1df1fde9a4ad3a5640913d3"
+  },
+  "raw/ple-main/sample_submissions/local-model/README.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814937,
+    "ast_hash": "f58b21f3965ef73e7df8533cd231bf3c",
+    "semantic_hash": "f58b21f3965ef73e7df8533cd231bf3c"
+  },
+  "raw/ple-main/sample_submissions/local-model/requirements.txt": {
+    "mtime": 1795477947.0,
+    "seen": 1796821302.8409133,
+    "ast_hash": "e754441acde2b1046389055d17c47200",
+    "semantic_hash": ""
+  },
+  "raw/ple-main/sample_submissions/minimal/README.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814949,
+    "ast_hash": "037b52be67179d917ee657d85b8eb669",
+    "semantic_hash": "037b52be67179d917ee657d85b8eb669"
+  },
+  "raw/ple-main/sample_submissions/minimal/requirements.txt": {
+    "mtime": 1795477947.0,
+    "seen": 1796821302.8409154,
+    "ast_hash": "e754441acde2b1046389055d17c47200",
+    "semantic_hash": ""
+  },
+  "raw/ple-main/sample_submissions/node-protocol/README.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281496,
+    "ast_hash": "d3991989583317f0e0da9c8da535214f",
+    "semantic_hash": "d3991989583317f0e0da9c8da535214f"
+  },
+  "raw/ple-main/sample_submissions/pi-opus/README.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.281497,
+    "ast_hash": "334ff5df5ba5d47f4f1d133ca5b70980",
+    "semantic_hash": "334ff5df5ba5d47f4f1d133ca5b70980"
+  },
+  "raw/ple-main/sample_submissions/pi-opus/requirements.txt": {
+    "mtime": 1795477947.0,
+    "seen": 1796821302.84092,
+    "ast_hash": "727f3e62262e1d38d2f291bd9a4d54ec",
+    "semantic_hash": ""
+  },
+  "raw/ple-main/sample_submissions/plan-verify/README.md": {
+    "mtime": 1795477947.0,
+    "seen": 1796832664.2814984,
+    "ast_hash": "4460ec61c823ab67b8845d45aec3c136",
+    "semantic_hash": "4460ec61c823ab67b8845d45aec3c136"
+  },
+  "raw/ple-main/sample_submissions/plan-verify/requirements.txt": {
+    "mtime": 1795477947.0,
+    "seen": 1796821302.840922,
+    "ast_hash": "e754441acde2b1046389055d17c47200",
+    "semantic_hash": ""
+  },
+  "raw/2610.30537v2.pdf": {
+    "mtime": 1796814931.5175853,
+    "seen": 1796832664.2814994,
+    "ast_hash": "a71a518a317344b3e7fb64c368dab763",
+    "semantic_hash": "a71a518a317344b3e7fb64c368dab763"
+  },
+  "raw/Google - Agent Harness on Physical-Engineering's Last Exam _ Kaggle.pdf": {
+    "mtime": 1796799353.0696204,
+    "seen": 1796832664.2815006,
+    "ast_hash": "07e9b30525b318109f3e97bb4d867afc",
+    "semantic_hash": "07e9b30525b318109f3e97bb4d867afc"
+  },
+  "raw/Introducing Physical-Engineering\u2019s Last Exam for agents _ Google Cloud Blog.pdf": {
+    "mtime": 1796799469.7095304,
+    "seen": 1796832664.281503,
+    "ast_hash": "88ed7b0739788eeb991b6dc410851bc3",
+    "semantic_hash": "88ed7b0739788eeb991b6dc410851bc3"
+  },
+  "raw/ple-bench_com.md": {
+    "mtime": 1796834066.080625,
+    "seen": 1796834140.363483,
+    "ast_hash": "f463e54c471c630842c0b956ed31745d",
+    "semantic_hash": "f463e54c471c630842c0b956ed31745d"
+  },
+  ".opencode/skills/llm-wiki/SKILL.md": {
+    "mtime": 1795305061.6255777,
+    "seen": 1796835044.1669934,
+    "ast_hash": "b61805220d2b19a7babccaa1ee4f3f41",
+    "semantic_hash": ""
+  },
+  "raw/The_Context_Engineering_Blueprint_mini_eBook.md": {
+    "mtime": 1796834940.2427382,
+    "seen": 1796835044.166999,
+    "ast_hash": "7d2db0a7133901f75d76ea1bf3f5e472",
+    "semantic_hash": ""
+  },
+  "raw/www_kaggle_com_competitions_physical-engineerings-last-exam_overview.md": {
+    "mtime": 1796834376.2639074,
+    "seen": 1796835044.167035,
+    "ast_hash": "fccdf76f87989b55896a6431c7ecbadf",
+    "semantic_hash": ""
+  },
+  "wiki/baseline-agent-architectures.md": {
+    "mtime": 1796834210.480291,
+    "seen": 1796835044.1670365,
+    "ast_hash": "10fe6356e36904cafbc93c8b1b9b1a5d",
+    "semantic_hash": ""
+  },
+  "wiki/competition-deliverables-and-submission-process.md": {
+    "mtime": 1796834210.480291,
+    "seen": 1796835044.1670377,
+    "ast_hash": "f14c33cf620cf809a71ee08fa3eec66f",
+    "semantic_hash": ""
+  },
+  "wiki/context-engineering-vs-deterministic-verification.md": {
+    "mtime": 1796834210.480291,
+    "seen": 1796835044.1670387,
+    "ast_hash": "93413b414d56b04e048c497ad6592f58",
+    "semantic_hash": ""
+  },
+  "wiki/engineering-disciplines.md": {
+    "mtime": 1796834210.480291,
+    "seen": 1796835044.1670396,
+    "ast_hash": "72d782dc25bcfbf97a50b7123faa1459",
+    "semantic_hash": ""
+  },
+  "wiki/evaluation-and-grading.md": {
+    "mtime": 1796834210.480291,
+    "seen": 1796835044.167041,
+    "ast_hash": "f251cbc1772e8a358992b71852eb177e",
+    "semantic_hash": ""
+  },
+  "wiki/google-agent-harness-hackathon.md": {
+    "mtime": 1796834210.480291,
+    "seen": 1796835044.1670418,
+    "ast_hash": "8d31d570b0a39874fa9482f36be8a897",
+    "semantic_hash": ""
+  },
+  "wiki/index.md": {
+    "mtime": 1796834530.5955503,
+    "seen": 1796835044.167043,
+    "ast_hash": "2db58a3acc8dc65e8f162bfed40162af",
+    "semantic_hash": ""
+  },
+  "wiki/kaggle-competition-overview.md": {
+    "mtime": 1796834502.695615,
+    "seen": 1796835044.1670442,
+    "ast_hash": "88ff5e4c71c7c9136bbcb3f5052aa5c2",
+    "semantic_hash": ""
+  },
+  "wiki/knowledge-graph-integration.md": {
+    "mtime": 1796834210.480291,
+    "seen": 1796835044.167045,
+    "ast_hash": "9080d4c94963706c35af7129211a8f7a",
+    "semantic_hash": ""
+  },
+  "wiki/log.md": {
+    "mtime": 1796834534.7355409,
+    "seen": 1796835044.167046,
+    "ast_hash": "5e37613146307f5cde770686ed41858a",
+    "semantic_hash": ""
+  },
+  "wiki/mvp-harness-architecture.md": {
+    "mtime": 1796834210.480291,
+    "seen": 1796835044.1670473,
+    "ast_hash": "e04b8e0484e984d6d6f0616c6337aec8",
+    "semantic_hash": ""
+  },
+  "wiki/open-source-simulation-tools.md": {
+    "mtime": 1796834210.480291,
+    "seen": 1796835044.1670482,
+    "ast_hash": "8a90f8baf88139a2f814dac5b747a72a",
+    "semantic_hash": ""
+  },
+  "wiki/ple-bench-platform.md": {
+    "mtime": 1796834210.4842908,
+    "seen": 1796835044.1670492,
+    "ast_hash": "ea077bbcf0a0ab3ecc3d4f92f3a42201",
+    "semantic_hash": ""
+  },
+  "wiki/source-ple-research-paper.md": {
+    "mtime": 1796834210.480291,
+    "seen": 1796835044.16705,
+    "ast_hash": "35e562ecd1cf7e02349c06a99dcc965d",
+    "semantic_hash": ""
+  },
+  "The_Context_Engineering_Blueprint_mini_eBook.pdf": {
+    "mtime": 1796814831.7020576,
+    "seen": 1796835044.167051,
+    "ast_hash": "73bd127f0f56c27951d232892644ec97",
+    "semantic_hash": ""
+  },
+  "raw/ple-main/sample_submissions/node-protocol/package-lock.json": {
+    "mtime": 1795477947.0,
+    "seen": 1796835044.1670578,
+    "ast_hash": "853937f4f7371478df01e8e254032a99",
+    "semantic_hash": ""
+  },
+  "raw/ple-main/sample_submissions/pi-opus/package-lock.json": {
+    "mtime": 1795477947.0,
+    "seen": 1796835044.1670587,
+    "ast_hash": "413d2f8aed0f2947c4a093c3e5b82750",
+    "semantic_hash": ""
+  }
+}

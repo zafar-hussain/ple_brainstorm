@@ -1,0 +1,100 @@
+{
+  "nodes": [
+    {
+      "id": "index.html",
+      "label": "index.html (Hello Worlds UI)",
+      "type": "document",
+      "source_file": "index.html",
+      "description": "Single-page solar system exploration web application with animated planets and vanilla JS controls.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "ple_info.md",
+      "label": "ple_info.md (PLE Knowledge Base)",
+      "type": "document",
+      "source_file": "ple_info.md",
+      "description": "Comprehensive report on Physical-Engineering's Last Exam benchmark, Kaggle hackathon, and verification pipeline.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "summary_task1.md",
+      "label": "summary_task1.md (Environment Verification)",
+      "type": "document",
+      "source_file": "summary_task1.md",
+      "description": "Summary record containing the active student account and Google Cloud project ID.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "Cloud Run Service: hello-worlds",
+      "label": "Cloud Run Service: hello-worlds",
+      "type": "infrastructure",
+      "source_file": "index.html",
+      "description": "Production deployment on Cloud Run in us-central1 hosting the index.html app.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "Physical-Engineering's Last Exam (PLE)",
+      "label": "Physical-Engineering's Last Exam (PLE)",
+      "type": "benchmark",
+      "source_file": "ple_info.md",
+      "description": "Benchmark testing autonomous agents on long-horizon physical engineering tasks.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "Google - Agent Harness Competition",
+      "label": "Google - Agent Harness Competition",
+      "type": "competition",
+      "source_file": "ple_info.md",
+      "description": "00k Kaggle competition evaluating agent harnesses across 56 hidden engineering tasks.",
+      "_origin": "semantic"
+    },
+    {
+      "id": "qwiklabs-gcp-04-e635d78033af-grading",
+      "label": "Grading Storage Bucket",
+      "type": "storage",
+      "source_file": "summary_task1.md",
+      "description": "Target Google Cloud Storage bucket for uploading verification artifacts.",
+      "_origin": "semantic"
+    }
+  ],
+  "edges": [
+    {
+      "source": "index.html",
+      "target": "Cloud Run Service: hello-worlds",
+      "relation": "HOSTED_ON",
+      "confidence": "EXTRACTED",
+      "_origin": "semantic"
+    },
+    {
+      "source": "ple_info.md",
+      "target": "Physical-Engineering's Last Exam (PLE)",
+      "relation": "DOCUMENTS",
+      "confidence": "EXTRACTED",
+      "_origin": "semantic"
+    },
+    {
+      "source": "ple_info.md",
+      "target": "Google - Agent Harness Competition",
+      "relation": "ANALYZES",
+      "confidence": "EXTRACTED",
+      "_origin": "semantic"
+    },
+    {
+      "source": "summary_task1.md",
+      "target": "qwiklabs-gcp-04-e635d78033af-grading",
+      "relation": "SUBMITTED_TO",
+      "confidence": "EXTRACTED",
+      "_origin": "semantic"
+    },
+    {
+      "source": "index.html",
+      "target": "ple_info.md",
+      "relation": "COEXISTENT_PROJECT_ARTIFACT",
+      "confidence": "INFERRED",
+      "_origin": "semantic"
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 1200,
+  "output_tokens": 450
+}
